@@ -1,5 +1,7 @@
 # ldifj
 
+[![circus](https://build.brkn.lol/badge/ldifj.svg)](https://build.brkn.lol/badge/ldifj)
+
 This Python script parses LDAP Data Interchange Format (LDIF) files,
 and outputs **JSON**!
 
